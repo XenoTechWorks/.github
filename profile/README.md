@@ -1,18 +1,23 @@
 
+
 <div align="center">
 
-  <img src="https://github.com/XenoTechWorks/.github/raw/refs/heads/main/assets/xeno-split-flap.gif" alt="XENO TECH" width="850">
+  <img src="https://raw.githubusercontent.com/XenoTechWorks/.github/main/assets/xeno-split-flap.gif" width="850" alt="XENO TECH" />
+
+  <br />
+
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1600&color=EF343C&center=true&vCenter=true&width=750&height=45&lines=Engineering+beyond+boundaries.;From+kernels+to+programming+languages.;Building+the+future+of+open+software.;Independent+ideas.+Real+engineering." alt="Xeno Tech animated introduction" />
 
   <br />
 
   <a href="https://xenoproject.tech">
-    <img src="https://img.shields.io/badge/Website-xenoproject.tech-DC2626?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Website" />
+    <img src="https://img.shields.io/badge/Website-DC2626?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Website" />
   </a>
   <a href="https://github.com/XenoTechWorks">
-    <img src="https://img.shields.io/badge/GitHub-XenoTechWorks-181717?style=for-the-badge&logo=github" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://github.com/orgs/XenoTechWorks/repositories">
-    <img src="https://img.shields.io/badge/Explore-Repositories-991B1B?style=for-the-badge&logo=git&logoColor=white" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Projects-991B1B?style=for-the-badge&logo=git&logoColor=white" alt="Projects" />
   </a>
 
 </div>
@@ -20,90 +25,64 @@
 ---
 
 
-## About Us
+## Who we are
 
-**Xeno Tech** is an independent technology studio exploring operating systems, kernel engineering, programming languages, compatibility technologies, and practical system tools.
+**Xeno Tech** is an independent technology studio exploring the foundations of computing — from operating systems and kernels to programming languages and everyday system tools.
 
-We build in the open, combining established engineering principles with unconventional ideas. Our focus is on understandable, maintainable software and making ambitious concepts testable, one step at a time.
+We build in the open, experiment with unconventional ideas, and value understandable engineering, compatibility, and user freedom.
 
-> Technology should empower its users, not restrict them.
-
-## Our Projects
-
-Our projects range from experimental research to practical software. Development stages, stability, and platform requirements vary between projects.
+## Projects
 
 ### Operating Systems & Kernels
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
-| **Meldra OS** | An experimental Linux-based operating system exploring selected BSD-inspired designs. | [GitHub](https://github.com/XenoTechWorks/Meldra-OS) |
-| **Kite Kernel** | An independent x86-64 kernel written in Zig, targeting Linux application compatibility. | [GitHub](https://github.com/XenoTechWorks/Kite) · [Website](https://kitekernel.vercel.app/) |
-| **Abora OS** | A NixOS-based Linux distribution emphasizing user choice, customization, and recoverability. | [GitHub](https://github.com/AnimatedGTVR/Abora-OS) |
-| **Abora Server** | A server-oriented edition of Abora OS focused on declarative configuration and recoverability. | [GitHub](https://github.com/XenoTechWorks/Abora-Server) |
-| **Abora Gaming Kernel** | A CachyOS-based kernel packaged for NixOS and Abora OS. | [GitHub](https://github.com/XenoTechWorks/abora-gaming-kernel) |
+| **Meldra OS** | Experimental Linux-based OS exploring BSD-inspired subsystem designs. | [Source](https://github.com/XenoTechWorks/Meldra-OS) |
+| **Kite Kernel** | Independent x86-64 kernel written in Zig, targeting Linux application compatibility. | [Source](https://github.com/XenoTechWorks/Kite) · [Website](https://kitekernel.vercel.app/) |
+| **Abora OS** | NixOS-based Linux distribution focused on user choice and system recoverability. | [Source](https://github.com/AnimatedGTVR/Abora-OS) |
+| **Abora Server** | Server-oriented edition of Abora OS. | [Source](https://github.com/XenoTechWorks/Abora-Server) |
+| **Abora Gaming Kernel** | CachyOS-derived kernel packaged for NixOS and Abora OS. | [Source](https://github.com/XenoTechWorks/abora-gaming-kernel) |
 
 ### Programming Languages
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
-| **Esh (ʃ#)** | A systems programming language without garbage collection, designed for kernels, tools, applications, and games. | [GitHub](https://github.com/XenoTechWorks/esh-lang) · [Website](https://esh-lang.vercel.app/) |
-| **Isora** | A constrained scripting language designed for game modifications, plugins, and user scripts. | [GitHub](https://github.com/AnimatedGTVR/Isora) |
+| **Esh (ʃ#)** | Systems programming language without garbage collection, designed for kernels, tools, applications, and games. | [Source](https://github.com/XenoTechWorks/esh-lang) · [Website](https://esh-lang.vercel.app/) |
+| **Isora** | Constrained scripting language for game mods, plugins, and user scripts. | [Source](https://github.com/AnimatedGTVR/Isora) |
 
-### System Tools & Infrastructure
+### System Software
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
-| **ANIX** | System configuration, updates, diagnostics, rollbacks, and recovery tooling for Abora OS. | [GitHub](https://github.com/XenoTechWorks/ANIX) |
-| **Flurry** | A universal software manager supporting Nix, Lix, Flatpak, and Snap. | [GitHub](https://github.com/XenoTechWorks/Flurry) |
+| **ANIX** | Abora OS configuration, updates, snapshots, rollbacks, and system management. | [Source](https://github.com/XenoTechWorks/ANIX) |
+| **Flurry** | Software manager for NixOS-based distributions supporting Nix, Lix, Flatpak, and Snap. | [Source](https://github.com/XenoTechWorks/Flurry) |
+
+> Projects are at different stages of development. Refer to their respective repositories for current status and requirements.
 
 ---
 
-## Our Technologies
+## Built with
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,rust,zig,cs,go,python,bash,linux,nix,git,github&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=c,cpp,rust,zig,nix,linux&theme=dark" alt="Development technologies" />
 
 </div>
 
-## Our Philosophy
+## Open by design
 
-- **User freedom** — Users should have meaningful control over their systems.
-- **Understandable engineering** — Complexity should serve a purpose.
-- **Performance** — Efficiency should never be an afterthought.
-- **Compatibility** — Progress should not require abandoning the past.
-- **Experimentation** — Unconventional ideas deserve to be explored, tested, and challenged.
+Good engineering is not about replacing everything that came before it. It's about understanding what works, improving what doesn't, and exploring what could be possible.
 
-We value established technologies while recognizing that there is always room for improvement.
-
-## Open Development
-
-Our repositories include experimental implementations, research projects, development tools, and independently maintained software.
-
-Not every experiment becomes a finished product — and that is part of the engineering process.
-
-## Contributing
-
-Contributions, testing, documentation, design feedback, and thoughtful bug reports are welcome.
-
-Each project maintains its own contribution process, development direction, and licensing requirements.
-
-For security-sensitive reports, follow the security reporting instructions published by the relevant project.
-
-## About Xeno Tech
-
-Xeno Tech operates alongside **Xeno Interactions**, with a focus on technology development, systems engineering, and software research.
-
-Together, we explore what software can become without forgetting the engineering foundations that made it possible.
+Contributions, technical discussions, testing, and documentation are welcome. Please follow each project's contribution and security reporting guidelines.
 
 ---
 
 <div align="center">
 
-**Xeno Tech — Engineering beyond boundaries.**
+**XENO TECH**
+
+*Independent ideas. Practical engineering.*
 
 [Website](https://xenoproject.tech) · [GitHub](https://github.com/XenoTechWorks)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080c18,50:312e81,100:6366f1&height=120&section=footer" width="100%" />
 
 </div>
