@@ -77,12 +77,4 @@ Contributions, technical discussions, testing, and documentation are welcome. Pl
 
 ---
 
-<div align="center">
 
-**XENO TECH**
-
-*Independent ideas. Practical engineering.*
-
-[Website](https://xenoproject.tech) · [GitHub](https://github.com/XenoTechWorks)
-
-</div>
